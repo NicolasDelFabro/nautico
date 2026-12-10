@@ -12,6 +12,7 @@ import {
 
 import { FaCheck } from "react-icons/fa";
 import ParaQuienes from "@/components/Desktop/ParaQuienesDesktop";
+import CarrucelFuncional from "@/components/Carruceles/CarrucelFuncional";
 
 const FuncionalDesktop = () => {
   return (
@@ -224,9 +225,7 @@ const FuncionalDesktop = () => {
 
         {/* CARRUSEL */}
         <section className="flex justify-center items-center w-full h-[400px] bg-primary">
-          <div className="flex justify-center items-center w-[85vw] h-[300px] bg-background rounded-3xl">
-            <h1 className="text-primary-text font-extrabold text-2xl"> CARRUSEL DE IMAGENES</h1>
-          </div>
+            <CarrucelFuncional />
         </section>
     </>
   );
