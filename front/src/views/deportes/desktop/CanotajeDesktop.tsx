@@ -235,6 +235,10 @@ const CanotajeDesktop = () => {
         <section className="flex justify-center items-center w-full h-[400px] bg-primary">
             <CarruecelCanotaje />
         </section>
+
+          {/* SEPAREADOR */}
+          {/* <div className="w-full h-8
+          bg-linear-to-b from-cyan-500 to-blue-500"></div> */}
     </>
   );
 };
