@@ -1,8 +1,11 @@
+'use client'
+
 import Image from "next/image";
 import Link from "next/link";
 import flayer from "../../../../public/Landing.png";
 import CanotajeCard from "../../../../public/canotaje7.jpg";
 import ParaQuienesMobile from "@/components/mobile/ParaQuienesMobile";
+
 import {
   FaMountain,
   FaHeartbeat,
@@ -10,6 +13,8 @@ import {
   FaShieldAlt,
   FaCheck,
 } from "react-icons/fa";
+
+import CarrucelCanotaje from "@/components/Carruceles/CarrucelCanotaje";
 
 const BENEFICIOS = [
   {
@@ -163,12 +168,13 @@ const CanotajeMobile = () => {
 
       {/* CARRUSEL */}
       <section className="flex justify-center items-center w-full h-[300px] bg-primary px-6">
-        <div className="flex justify-center items-center w-full h-[240px] bg-background rounded-3xl">
-          <h1 className="text-primary-text font-extrabold text-lg text-center px-4">
-            CARRUSEL DE IMAGENES
-          </h1>
-        </div>
+        <CarrucelCanotaje />            
       </section>
+
+      {/* SEPARADOR */}
+      <div className="w-full h-8
+      bg-gradient-to-b from-secundary to-primary">
+      </div>
     </>
   );
 };

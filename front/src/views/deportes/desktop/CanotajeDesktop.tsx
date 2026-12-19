@@ -1,3 +1,5 @@
+'use client'
+
 import Image from "next/image";
 import Link from "next/link";
 import flayer from "../../../../public/canotaje7.jpg";
@@ -11,6 +13,8 @@ import {
 } from "react-icons/fa";
 
 import { FaCheck } from "react-icons/fa";
+
+import CarruecelCanotaje from "@/components/Carruceles/CarrucelCanotaje";
 
 const CanotajeDesktop = () => {
   return (
@@ -229,10 +233,12 @@ const CanotajeDesktop = () => {
 
         {/* CARRUSEL */}
         <section className="flex justify-center items-center w-full h-[400px] bg-primary">
-          <div className="flex justify-center items-center w-[85vw] h-[300px] bg-background rounded-3xl">
-            <h1 className="text-primary-text font-extrabold text-2xl"> CARRUSEL DE IMAGENES</h1>
-          </div>
+            <CarruecelCanotaje />
         </section>
+
+          {/* SEPAREADOR */}
+          {/* <div className="w-full h-8
+          bg-linear-to-b from-cyan-500 to-blue-500"></div> */}
     </>
   );
 };

@@ -1,3 +1,5 @@
+'use client'
+
 import Image from "next/image";
 import Link from "next/link";
 import flayer from "../../../../public/Landing.png";
@@ -10,6 +12,8 @@ import {
   FaUsers,
   FaCheck,
 } from "react-icons/fa";
+
+import CarrucelFuncional from "@/components/Carruceles/CarrucelFuncional";
 
 const BENEFICIOS = [
   {
@@ -158,11 +162,7 @@ const FuncionalMobile = () => {
 
       {/* CARRUSEL */}
       <section className="flex justify-center items-center w-full h-[300px] bg-primary px-6">
-        <div className="flex justify-center items-center w-full h-[240px] bg-background rounded-3xl">
-          <h1 className="text-primary-text font-extrabold text-lg text-center px-4">
-            CARRUSEL DE IMAGENES
-          </h1>
-        </div>
+        <CarrucelFuncional />
       </section>
     </>
   );
